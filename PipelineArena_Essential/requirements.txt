@@ -1,0 +1,6 @@
+pandas
+numpy
+streamlit>=1.46
+sqlalchemy
+pymysql
+psycopg2-binary
