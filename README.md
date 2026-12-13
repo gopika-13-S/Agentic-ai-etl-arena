@@ -66,6 +66,10 @@ PipelineArena_Essential/
 └── requirements.txt
 ```
 
+## Visual preview
+
+![PipelineArena interface](PipelineArena_Essential/arena/assets/hero.jpg)
+
 ## Demo
 
 A narrated demonstration is available at [`PipelineArena_Essential/pipelinearena-demo.mp4`](PipelineArena_Essential/pipelinearena-demo.mp4).
